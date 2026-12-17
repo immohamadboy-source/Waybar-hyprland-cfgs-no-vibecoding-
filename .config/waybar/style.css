@@ -1,0 +1,44 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: Iosevka Nerd Font;
+    font-size: 14px;
+    min-height: 0;
+}
+
+window#waybar {
+    background-color: #232136;
+    color: #ffffff;
+}
+
+#workspaces button {
+    padding: 4px;
+    background: transparent;
+    color: white;
+    margin: 2px 0px 2px 2px;
+    border-radius: 2px;
+}
+
+#workspaces button.active {
+    color: white;
+    border-bottom: 2px solid #eb6f92;
+    border-radius: 0px;
+}
+
+#workspaces button:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+#workspaces button.urgent {
+    background-color: #eb4d4b;
+}
+
+#pulseaudio,
+#cpu,
+#tray,
+#memory {
+    border-radius: 3px;
+    padding: 2px 5px;
+    background: #393552;
+    margin: 2px 7px 2px 0px;
+}
